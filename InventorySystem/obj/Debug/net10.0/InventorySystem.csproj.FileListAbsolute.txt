@@ -1,0 +1,14 @@
+C:\Users\johsr\BackendMastery\InventorySystem\InventorySystem\bin\Debug\net10.0\InventorySystem.exe
+C:\Users\johsr\BackendMastery\InventorySystem\InventorySystem\bin\Debug\net10.0\InventorySystem.deps.json
+C:\Users\johsr\BackendMastery\InventorySystem\InventorySystem\bin\Debug\net10.0\InventorySystem.runtimeconfig.json
+C:\Users\johsr\BackendMastery\InventorySystem\InventorySystem\bin\Debug\net10.0\InventorySystem.dll
+C:\Users\johsr\BackendMastery\InventorySystem\InventorySystem\bin\Debug\net10.0\InventorySystem.pdb
+C:\Users\johsr\BackendMastery\InventorySystem\InventorySystem\obj\Debug\net10.0\InventorySystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\johsr\BackendMastery\InventorySystem\InventorySystem\obj\Debug\net10.0\InventorySystem.AssemblyInfoInputs.cache
+C:\Users\johsr\BackendMastery\InventorySystem\InventorySystem\obj\Debug\net10.0\InventorySystem.AssemblyInfo.cs
+C:\Users\johsr\BackendMastery\InventorySystem\InventorySystem\obj\Debug\net10.0\InventorySystem.csproj.CoreCompileInputs.cache
+C:\Users\johsr\BackendMastery\InventorySystem\InventorySystem\obj\Debug\net10.0\InventorySystem.dll
+C:\Users\johsr\BackendMastery\InventorySystem\InventorySystem\obj\Debug\net10.0\refint\InventorySystem.dll
+C:\Users\johsr\BackendMastery\InventorySystem\InventorySystem\obj\Debug\net10.0\InventorySystem.pdb
+C:\Users\johsr\BackendMastery\InventorySystem\InventorySystem\obj\Debug\net10.0\InventorySystem.genruntimeconfig.cache
+C:\Users\johsr\BackendMastery\InventorySystem\InventorySystem\obj\Debug\net10.0\ref\InventorySystem.dll
